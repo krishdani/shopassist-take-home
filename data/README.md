@@ -12,6 +12,7 @@ Everything here is fictional: the store, the brands, the products, the customers
 | `order_items.csv` | The same order lines, one per row, with the unit price at the time of purchase |
 | `shipments.csv` | Tracking id, carrier and shipping status for every order that was not cancelled |
 | `eval_questions.json` | 10 test questions. Work out the right answers and sources from the documents yourself. |
+| `recommendation_questions.json` | 4 test requests with a budget and needs, for the product suggestion feature |
 
 **Dates.** All dates are relative to the store's "today", **2026-12-20**. Use that date (make it configurable, e.g. `STORE_TODAY=2026-12-20`) for the 7 day return window, so your results match ours.
 
